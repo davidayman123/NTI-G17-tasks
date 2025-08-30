@@ -1,0 +1,18 @@
+.ul1{
+    background-color:#4070F4 ;
+}
+.color{
+    color: white;
+}
+@media(max-width:576px){
+    /* mobile */
+    .raw{
+        display: none;
+    }
+}
+.container{
+    margin-top: 20px;
+}
+.footer {
+            margin-top: auto;
+}
