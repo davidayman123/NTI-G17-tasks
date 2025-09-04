@@ -1,0 +1,128 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;      
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  background: #000;
+  padding: 15px 50px;
+  z-index: 1000;        
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3); 
+}
+
+.navbar .logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.navbar .logo span {
+  color: #00aaff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.nav-links li a.active,
+.nav-links li a:hover {
+  color: #00aaff;
+}
+
+/* Background */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: url("bg.jpg") no-repeat center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+/* Profile Box */
+.form-container {
+  background: rgba(0,0,0,0.8);
+  padding: 40px;
+  border-radius: 12px;
+  width: 400px;
+  text-align: center;
+  color: #fff;
+  margin-top: 150px; 
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+.form-container h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #00aaff;
+}
+
+.form-container p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.form-container strong {
+  color: #00aaff;
+}
+/* Input & Button Style */
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-container input {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+  font-size: 16px;
+}
+
+.form-container button {
+  padding: 12px;
+  background: #00aaff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-container button:hover {
+  background: #0088cc;
+}
+
+.form-container a {
+  color: #00aaff;
+  text-decoration: none;
+}
+
+.form-container a:hover {
+  text-decoration: underline;
+}
